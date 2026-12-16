@@ -153,5 +153,5 @@ The findings demonstrate the potential of machine learning models to support cus
 
 Statistics Undergraduate
 
-GitHub: @tharukibandara242-cmd
+GitHub: [@tharukibandara242-cmd](https://github.com/tharukibandara242-cmd)
 
