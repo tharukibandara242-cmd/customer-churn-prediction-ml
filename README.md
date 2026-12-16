@@ -116,7 +116,7 @@ Early stopping was applied with a patience of 5 epochs to reduce unnecessary tra
 
 ### MLP Confusion Matrix
 
-![MLP Confusion Matrix](./images/MLP_Confusion_Matrix.png)
+![MLP Confusion Matrix](./images/mlp_confusion_matrix.png)
 
 ## Model Performance Comparison
 
