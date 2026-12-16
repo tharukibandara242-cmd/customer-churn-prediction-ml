@@ -90,3 +90,11 @@ XGBoost achieved the highest performance across all four evaluation metrics.
 Both machine learning models demonstrated strong predictive performance. However, XGBoost outperformed the MLP model in accuracy, precision, recall, and F1-score.
 
 This project demonstrates the application of machine learning, neural networks, hyperparameter optimization, and model evaluation techniques for customer churn prediction.
+
+## Author
+
+**Tharuki Bandara**
+
+Statistics Undergraduate 
+
+GitHub: [@buddhi20010406](https://github.com/tharukibandara242-cmd)
